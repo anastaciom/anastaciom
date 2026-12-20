@@ -22,7 +22,7 @@
 </p>
  <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,mongodb,firebase,postgres,prisma,express,docker,jest,redis" /> 
+    <img src="https://skillicons.dev/icons?i=nodejs,mongodb,firebase,postgres,prisma,express,docker,jest,redis,nginx,aws" /> 
   </a>
 </p>
  <p align="center">
